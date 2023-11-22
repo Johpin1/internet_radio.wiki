@@ -1,8 +1,7 @@
-Welcome to the internet_radio wiki!\
-\
 Voor Linux console, heeft Dialog en MPlayer nodig\
 \
 Gebruik: internet_radio "voorkeuzezender (uit 0 t/m 9 en a t/m e)"\
+Zonder argument wordt 3FM gekozen (kan in code eenvoudig worden veranderd)\
 -h "help"\
 \
 0 "Joy Radio "\
@@ -23,4 +22,4 @@ e "NL Nederpop"\
 f "geen"\
 
 
-![Schermafdruk internet_radio](https://github.com/Johpin1/internet_radio/blob/main/schermafdruk_internet_radio.png)
+![Schermafdruk internet_radio](https://github.com/Johpin1/internet_radio/blob/main/schermafdruk_internet_radio_1.png)
