@@ -1,7 +1,7 @@
 Voor Linux console, heeft Dialog en MPlayer nodig\
 \
 Gebruik: internet_radio "voorkeuzezender (uit 0 t/m 9, a t/m e of leeg)"\
-Bijvoorbeeld: internet_radio 3
+Bijvoorbeeld: internet_radio 3\
 Zonder argument wordt 3FM gekozen. Dit kan in de code eenvoudig worden veranderd,\
 net zoals de lijst met radiostations.\
 -h "help"\
